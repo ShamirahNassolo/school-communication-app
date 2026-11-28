@@ -116,7 +116,7 @@ The project uses the following technologies:
 
 8. Current System Limitations
 
-Some communication functions depend on external services. For example, actual SMS delivery requires an SMS service provider, while actual email delivery requires an email service configuration. These integrations are not fully completed in the current version.
+Some communication functions depend on external services. For example, actual SMS delivery requires an SMS service provider. This integrations is not fully completed in the current version.
 
 The mobile application is also still under development, and some functions may not yet be fully connected to the web application's database.
 
